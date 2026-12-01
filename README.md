@@ -1,1 +1,1 @@
-A Game to help people stop procrastination.
+A Game to help people stop procrastinating.
